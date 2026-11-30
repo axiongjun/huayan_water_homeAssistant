@@ -1,0 +1,22 @@
+{
+  "config": {
+    "flow_title": "芜湖华衍水务 {name}",
+    "step": {
+      "user": {
+        "title": "芜湖华衍水务",
+        "description": "输入 11 位客户编号（户号），可在微信「芜湖华衍水务」公众号 → 我的用水 中查看。",
+        "data": {
+          "cust_no": "客户编号（户号）"
+        }
+      }
+    },
+    "error": {
+      "invalid_cust_no": "户号格式不正确，应为 6~12 位数字",
+      "cannot_connect": "无法连接水务接口，请检查网络或稍后重试",
+      "unknown": "未知错误，请查看日志"
+    },
+    "abort": {
+      "already_configured": "该户号已经添加过了"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "domain": "huayan_water",
+  "name": "芜湖华衍水务",
+  "version": "1.0.2",
+  "config_flow": true,
+  "documentation": "https://github.com/axiongjun/huayan_water_homeAssistant",
+  "issue_tracker": "https://github.com/axiongjun/huayan_water_homeAssistant/issues",
+  "dependencies": [],
+  "requirements": [],
+  "codeowners": ["@axiongjun"],
+  "iot_class": "cloud_polling"
+}

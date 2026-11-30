@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 打包产物（通过 Release 附件分发，不入库）
+dist/
+*.zip
+*.bundle
+
+# 本地 HA 运行数据，绝不能入库
+.storage/
+secrets.yaml
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 本地工作数据：项目日志含真实户号/服务器信息，绝不可入库
+.workbuddy/

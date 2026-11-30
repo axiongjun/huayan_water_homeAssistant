@@ -1,0 +1,17 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Wuhu Huayan Water",
+        "description": "Enter your 11-digit customer number (shown in the WeChat account under My Water Usage).",
+        "data": { "cust_no": "Customer number" }
+      }
+    },
+    "error": {
+      "invalid_cust_no": "Customer number must be 6-12 digits",
+      "cannot_connect": "Cannot reach the water utility API",
+      "unknown": "Unknown error, check the logs"
+    },
+    "abort": { "already_configured": "This customer number is already configured" }
+  }
+}
